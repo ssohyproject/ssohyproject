@@ -3,9 +3,10 @@
     </div>
     <div style="text-align: left;"> 
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 안녕하세요, 쏘이입니다! 👋 </h2>  
-    <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;">  <li>
-저는 복잡한 문제를 쪼개고, 쓰기 쉬운 흐름으로 정리하는 기획자입니다.
-여기는 완성작 전시관보다 **기획·프롬프트·자동화 실험을 쌓아두는 아카이브**에 가까워요.
+    <div style="font-weight: 700; font-size: 16px; text-align: left; color: #282d33;">  <li>
+
+        저는 복잡한 문제를 쪼개고, 쓰기 쉬운 흐름으로 정리하는 기획자입니다.
+        여기는 완성작 전시관보다 **기획·프롬프트·자동화 실험을 쌓아두는 아카이브**에 가까워요.
 
 - 🧪 실험 중인 것: [AI 워크플로우 / 리서치 / 프로토타입 기록]
 - ☕ 요즘 좋아하는 것: [커피 / 사우나 / 강아지]
